@@ -8,4 +8,4 @@
 [Twitter](https://goo.gl/h8iyRJ) | 
 [Website](https://goo.gl/qqwh6k) | 
 
-Simple Node.js and Express
+Quick start sample for Node.js and Express
